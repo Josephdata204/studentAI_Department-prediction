@@ -1,0 +1,116 @@
+{
+  "accuracy": 0.19996,
+  "precision_macro": 0.194667,
+  "recall_macro": 0.199346,
+  "f1_macro": 0.119145,
+  "precision_weighted": 0.194678,
+  "recall_weighted": 0.19996,
+  "f1_weighted": 0.119438,
+  "per_class": {
+    "Arts": {
+      "precision": 0.196078,
+      "recall": 0.010003,
+      "f1_score": 0.019036,
+      "support": 2999
+    },
+    "Business": {
+      "precision": 0.197917,
+      "recall": 0.019083,
+      "f1_score": 0.034809,
+      "support": 2987
+    },
+    "Engineering": {
+      "precision": 0.200399,
+      "recall": 0.200465,
+      "f1_score": 0.200432,
+      "support": 3008
+    },
+    "Medical": {
+      "precision": 0.178571,
+      "recall": 0.01336,
+      "f1_score": 0.02486,
+      "support": 2994
+    },
+    "Science": {
+      "precision": 0.200371,
+      "recall": 0.753821,
+      "f1_score": 0.31659,
+      "support": 3010
+    }
+  },
+  "confusion_matrix": [
+    [
+      30,
+      47,
+      595,
+      50,
+      2277
+    ],
+    [
+      30,
+      57,
+      631,
+      43,
+      2226
+    ],
+    [
+      33,
+      49,
+      603,
+      48,
+      2275
+    ],
+    [
+      28,
+      73,
+      576,
+      40,
+      2277
+    ],
+    [
+      32,
+      62,
+      604,
+      43,
+      2269
+    ]
+  ],
+  "test_loss": 1.60945,
+  "best_model_name": "M3_ANN_Dropout",
+  "test_samples": 14998,
+  "avg_max_confidence": 0.20197,
+  "pred_distribution": {
+    "Arts": 153,
+    "Business": 288,
+    "Engineering": 3009,
+    "Medical": 224,
+    "Science": 11324
+  },
+  "top_confusions": [
+    {
+      "true_class": "Arts",
+      "predicted_class": "Science",
+      "count": 2277
+    },
+    {
+      "true_class": "Medical",
+      "predicted_class": "Science",
+      "count": 2277
+    },
+    {
+      "true_class": "Engineering",
+      "predicted_class": "Science",
+      "count": 2275
+    },
+    {
+      "true_class": "Business",
+      "predicted_class": "Science",
+      "count": 2226
+    },
+    {
+      "true_class": "Business",
+      "predicted_class": "Engineering",
+      "count": 631
+    }
+  ]
+}

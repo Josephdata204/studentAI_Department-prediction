@@ -1,0 +1,7 @@
+model_name,architecture,optimizer,batch_size,params,epochs_run,train_time_sec,train_loss,train_accuracy,val_loss,val_accuracy,val_precision_macro,val_recall_macro,val_f1_macro,val_f1_weighted
+M3_ANN_Dropout,Dense(128)-Drop(0.3)->64-Drop(0.2)->32 -> Softmax(5),Adam (lr=1e-3),256,11781,9,10.83,1.60936,0.2019,1.60946,0.201187,0.206704,0.200563,0.122801,0.123087
+M2_ANN_Profond,Dense(256)->128->64->32 (ReLU) -> Softmax(5),Adam (lr=1e-3),256,45957,6,7.47,1.6092,0.2081,1.60948,0.198253,0.192667,0.198318,0.17403,0.173928
+M4_ANN_L1L2,"Dense(128)->64->32 (L1=1e-5, L2=1e-4) -> Softmax(5)",Adam (lr=1e-3),256,11781,27,30.5,1.60939,0.20843,1.61004,0.19772,0.195373,0.197726,0.178576,0.178571
+M5_ANN_BatchNorm,Dense(128)-BN-Drop(0.25)->64-BN-Drop(0.2)->32-BN -> Softmax(5),Adam (lr=1e-3),256,12453,20,38.71,1.60661,0.21874,1.61079,0.195654,0.195119,0.195683,0.194377,0.194359
+M1_ANN_Simple,Dense(64)-ReLU -> Dense(32)-ReLU -> Softmax(5),Adam (lr=1e-3),256,2885,9,8.18,1.60761,0.21644,1.61097,0.198587,0.19835,0.198569,0.192381,0.192392
+M6_ANN_RMSprop_ELU,Dense(96)-BN-ELU-Drop(0.25)->48-BN-ELU-Drop(0.2) (L2) -> Softmax(5),RMSprop (lr=5e-4),512,6293,30,29.38,1.61156,0.21074,1.61267,0.198987,0.199504,0.19899,0.19448,0.194481
