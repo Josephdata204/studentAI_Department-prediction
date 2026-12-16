@@ -1,0 +1,65 @@
+{
+  "random_state": 42,
+  "numeric_features": [
+    "Age",
+    "CGPA",
+    "Sleep_Duration",
+    "Study_Hours",
+    "Social_Media_Hours",
+    "Physical_Activity",
+    "Stress_Level"
+  ],
+  "binary_features": [
+    "Gender_Male",
+    "Depression_True"
+  ],
+  "all_features": [
+    "Age",
+    "CGPA",
+    "Sleep_Duration",
+    "Study_Hours",
+    "Social_Media_Hours",
+    "Physical_Activity",
+    "Stress_Level",
+    "Gender_Male",
+    "Depression_True"
+  ],
+  "target_col": "Department",
+  "classes": [
+    "Arts",
+    "Business",
+    "Engineering",
+    "Medical",
+    "Science"
+  ],
+  "class_to_idx": {
+    "Arts": 0,
+    "Business": 1,
+    "Engineering": 2,
+    "Medical": 3,
+    "Science": 4
+  },
+  "scaler_mean": {
+    "Age": 21.006828473878944,
+    "CGPA": 2.8986954472078974,
+    "Sleep_Duration": 7.002147112184112,
+    "Study_Hours": 4.505422779674576,
+    "Social_Media_Hours": 3.5041113698375734,
+    "Physical_Activity": 74.21869687575892,
+    "Stress_Level": 4.13158383451665
+  },
+  "scaler_std": {
+    "Age": 1.998494940868743,
+    "CGPA": 0.5313994661383201,
+    "Sleep_Duration": 1.497916188462831,
+    "Study_Hours": 1.977796933936212,
+    "Social_Media_Hours": 1.4848230873366701,
+    "Physical_Activity": 43.340614169406045,
+    "Stress_Level": 1.4257476662332014
+  },
+  "split_sizes": {
+    "train": 70001,
+    "val": 15001,
+    "test": 14998
+  }
+}
